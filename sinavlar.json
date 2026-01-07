@@ -1,0 +1,26 @@
+[
+  {
+    "isim": "YKS (TYT-AYT) 2026",
+    "kurum": "ÖSYM",
+    "tarih": "08.06.2026",
+    "son_basvuru": "20.05.2026",
+    "ucret": "1200 TL",
+    "link": "https://gis.osym.gov.tr"
+  },
+  {
+    "isim": "İOKBS (Bursluluk)",
+    "kurum": "MEB",
+    "tarih": "21.04.2026",
+    "son_basvuru": "01.04.2026",
+    "ucret": "Ücretsiz",
+    "link": "https://mebbis.meb.gov.tr"
+  },
+  {
+    "isim": "AÖF Bahar Dönemi",
+    "kurum": "AÖF",
+    "tarih": "15.04.2026",
+    "son_basvuru": "10.04.2026",
+    "ucret": "750 TL",
+    "link": "https://augis.anadolu.edu.tr"
+  }
+]
